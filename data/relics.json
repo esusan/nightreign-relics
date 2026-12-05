@@ -659,8 +659,8 @@
         "assets/relics/scholar-all_1.png",
         "assets/relics/scholar-all_2.png"
       ],
-      "hpLv15": 990,
-      "attackLv15": 97,
+      "hpLv15": 980,
+      "attackLv15": 87,
       "initialSkill": "冷気の霧",
       "concept": "サポ学",
       "bossIds": [
