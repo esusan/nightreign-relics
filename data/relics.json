@@ -58,7 +58,17 @@
       "id": "scholar",
       "name": "学者",
       "icon": "assets/characters/scholar.png",
-      "attackLabel": "Lv15 学者の刺剣R1"
+      "attackLabel": "Lv15 学者の刺剣R1",
+      "extraStats": [
+        {
+          "key": "firePotLv15",
+          "label": "Lv15 火炎壺"
+        },
+        {
+          "key": "bellLv3",
+          "label": "Lv3 鈴"
+        }
+      ]
     },
     {
       "id": "undertaker",
@@ -667,6 +677,56 @@
         "unknown"
       ],
       "createdAt": "2026-11-13"
+    },
+    {
+      "id": "scholar-tsubo",
+      "characterId": "scholar",
+      "relicImages": [
+        "assets/relics/scholar-tsubo_1.png",
+        "assets/relics/scholar-tsubo_2.png"
+      ],
+      "hpLv15": 940,
+      "attackLv15": 63,
+      "firePotLv15": 956,
+      "initialSkill": "冷気の霧",
+      "concept": "ツボ学",
+      "bossIds": [
+        "play"
+      ],
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": "scholar-suzu",
+      "characterId": "scholar",
+      "relicImages": [
+        "assets/relics/scholar-suzu_1.png",
+        "assets/relics/scholar-suzu_2.png"
+      ],
+      "hpLv15": 1100,
+      "attackLv15": 96,
+      "bellLv3": 220,
+      "initialSkill": "霜踏み",
+      "concept": "スズ学",
+      "bossIds": [
+        "play"
+      ],
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": "scholar-hp",
+      "characterId": "scholar",
+      "relicImages": [
+        "assets/relics/scholar-hp_1.png",
+        "assets/relics/scholar-hp_2.png"
+      ],
+      "hpLv15": 1040,
+      "attackLv15": 104,
+      "initialSkill": "霜踏み",
+      "concept": "HP学",
+      "bossIds": [
+        "play"
+      ],
+      "createdAt": "2026-12-05"
     },
     {
       "id": "undertaker-all-hp",
