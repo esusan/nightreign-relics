@@ -661,7 +661,7 @@
       ],
       "hpLv15": 980,
       "attackLv15": 87,
-      "initialSkill": "冷気の霧",
+      "initialSkill": "霜踏み",
       "concept": "サポ学",
       "bossIds": [
         "gladius",
@@ -676,7 +676,7 @@
         "straghess",
         "unknown"
       ],
-      "createdAt": "2026-11-13"
+      "createdAt": "2026-12-05"
     },
     {
       "id": "scholar-tsubo",
