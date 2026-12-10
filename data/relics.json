@@ -800,8 +800,8 @@
         "assets/relics/raider-maris_1.png",
         "assets/relics/raider-maris_2.png"
       ],
-      "hpLv15": 1320,
-      "attackLv15": 161,
+      "hpLv15": 1340,
+      "attackLv15": 158,
       "concept": "マリス用に戦技と大盾睡眠耐性に寄せる",
       "createdAt": "2026-12-10"
     },
