@@ -755,22 +755,6 @@
       "createdAt": "2026-11-13"
     },
     {
-      "id": "raider-zokusei",
-      "characterId": "raider",
-      "bossIds": [
-        "gladius",
-        "fulghor"
-      ],
-      "relicImages": [
-        "assets/relics/raider-zokusei_1.png",
-        "assets/relics/raider-zokusei_2.png"
-      ],
-      "hpLv15": 1386,
-      "attackLv15": 164,
-      "concept": "属性カット寄せ",
-      "createdAt": "2026-12-10"
-    },
-    {
       "id": "raider-all",
       "characterId": "raider",
       "relicImages": [
@@ -781,11 +765,14 @@
       "attackLv15": 155,
       "concept": "汎用無頼漢",
       "bossIds": [
+        "gladius",
         "adel",
         "gnoster",
+        "fulghor",
         "caligo",
         "heolstor",
         "harmonia",
+        "straghess",
         "unknown"
       ],
       "createdAt": "2026-12-10"
