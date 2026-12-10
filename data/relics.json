@@ -777,8 +777,8 @@
         "assets/relics/raider-all_1.png",
         "assets/relics/raider-all_2.png"
       ],
-      "hpLv15": 1386,
-      "attackLv15": 164,
+      "hpLv15": 1474,
+      "attackLv15": 155,
       "concept": "汎用無頼漢",
       "bossIds": [
         "adel",
