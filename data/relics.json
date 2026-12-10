@@ -824,7 +824,7 @@
       "id": "raider-straghess",
       "characterId": "raider",
       "bossIds": [
-        "straghess"
+        "play"
       ],
       "relicImages": [
         "assets/relics/raider-straghess_1.png",
