@@ -816,10 +816,10 @@
         "assets/relics/raider-libra_1.png",
         "assets/relics/raider-libra_2.png"
       ],
-      "hpLv15": 1474,
-      "attackLv15": 152,
+      "hpLv15": 1300,
+      "attackLv15": 203,
       "concept": "発狂耐性とクロスボウに寄せる",
-      "createdAt": "2026-12-10"
+      "createdAt": "2026-12-13"
     },
     {
       "id": "raider-straghess",
