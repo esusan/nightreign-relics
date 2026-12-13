@@ -45,7 +45,8 @@
       "icon": "assets/characters/recluse.png",
       "attackLabel": "Lv15 隠者の杖 輝石のつぶて",
       "extraStats": [
-        { "key": "meteorGravityChargeLv15", "label": "Lv15 隕石の杖 重力弾タメ" }
+        { "key": "meteorGravityChargeLv15", "label": "Lv15 隕石の杖 重力弾タメ" },
+        { "key": "glintbladeLv15", "label": "Lv15 魔術の輝剣" }
       ]
     },
     {
@@ -567,6 +568,21 @@
       "meteorGravityChargeLv15": 1013,
       "concept": "重力特化",
       "createdAt": "2026-11-09"
+    },
+    {
+      "id": "recluse-glintblade",
+      "characterId": "recluse",
+      "bossIds": [
+        "play"
+      ],
+      "relicImages": [
+        "assets/relics/recluse-glintblade_1.png",
+        "assets/relics/recluse-glintblade_2.png"
+      ],
+      "hpLv15": "740(1110)",
+      "glintbladeLv15": 328,
+      "concept": "輝剣隠者",
+      "createdAt": "2026-12-13"
     },
     {
       "id": "wylder-all",
