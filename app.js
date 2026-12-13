@@ -433,7 +433,7 @@ async function main() {
     const stat = document.createElement("div");
     stat.className = "stat-row";
     if (!hasGroupHp) stat.appendChild(buildHpBadge(entry.hpLv15));
-    if (!hasGroupHp) stat.appendChild(buildAttackBadge(entry.attackLv15));
+    if (!hasGroupHp && !entry.hideAttack) stat.appendChild(buildAttackBadge(entry.attackLv15));
     if (!hasGroupHp) appendExtraStatBadges(stat, entry);
     if (!hasGroupHp && entry.initialSkill) stat.appendChild(buildSkillBadge(entry.initialSkill));
 

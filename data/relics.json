@@ -580,6 +580,7 @@
         "assets/relics/recluse-glintblade_2.png"
       ],
       "hpLv15": "740(1110)",
+      "hideAttack": true,
       "glintbladeLv15": 328,
       "concept": "輝剣隠者",
       "createdAt": "2026-12-13"
