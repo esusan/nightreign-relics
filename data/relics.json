@@ -776,8 +776,8 @@
         "assets/relics/raider-all_1.png",
         "assets/relics/raider-all_2.png"
       ],
-      "hpLv15": 1474,
-      "attackLv15": 155,
+      "hpLv15": 1430,
+      "attackLv15": 184,
       "concept": "汎用無頼漢",
       "bossIds": [
         "adel",
@@ -789,7 +789,7 @@
         "straghess",
         "unknown"
       ],
-      "createdAt": "2026-12-10"
+      "createdAt": "2026-12-13"
     },
     {
       "id": "raider-maris",
