@@ -778,6 +778,20 @@
       "createdAt": "2026-12-13"
     },
     {
+      "id": "raider-gladius",
+      "characterId": "raider",
+      "bossIds": [
+        "gladius"
+      ],
+      "relicImages": [
+        "assets/relics/raider-gladius_1.png",
+        "assets/relics/raider-gladius_2.png"
+      ],
+      "initialSkill": "聖なる刃",
+      "concept": "聖なる刃1段",
+      "createdAt": "2026-12-13"
+    },
+    {
       "id": "raider-maris",
       "characterId": "raider",
       "bossIds": [
