@@ -755,21 +755,6 @@
       "createdAt": "2026-11-13"
     },
     {
-      "id": "raider-gladius",
-      "characterId": "raider",
-      "bossIds": [
-        "gladius"
-      ],
-      "relicImages": [
-        "assets/relics/raider-gladius_1.png",
-        "assets/relics/raider-gladius_2.png"
-      ],
-      "hpLv15": 1474,
-      "attackLv15": 152,
-      "concept": "クロスボウと炎カットに寄せる",
-      "createdAt": "2026-12-12"
-    },
-    {
       "id": "raider-all",
       "characterId": "raider",
       "relicImages": [
@@ -780,6 +765,7 @@
       "attackLv15": 184,
       "concept": "汎用無頼漢",
       "bossIds": [
+        "gladius",
         "adel",
         "gnoster",
         "fulghor",
