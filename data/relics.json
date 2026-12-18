@@ -586,6 +586,21 @@
       "createdAt": "2026-12-13"
     },
     {
+      "id": "recluse-seikin-hikakin",
+      "characterId": "recluse",
+      "bossIds": [
+        "play"
+      ],
+      "relicImages": [
+        "assets/relics/recluse-seikin-hikakin_1.png",
+        "assets/relics/recluse-seikin-hikakin_2.png"
+      ],
+      "hpLv15": "920(1380)",
+      "attackLv15": 175,
+      "concept": "セイキンヒカキンアーツ2積み隠者",
+      "createdAt": "2026-12-18"
+    },
+    {
       "id": "wylder-all",
       "characterId": "wylder",
       "relicImages": [
