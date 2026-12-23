@@ -794,7 +794,7 @@
         "assets/relics/raider-all_2.png"
       ],
       "hpLv15": 1430,
-      "attackLv15": 184,
+      "attackLv15": 182,
       "concept": "汎用無頼漢",
       "bossIds": [
         "adel",
@@ -806,7 +806,7 @@
         "straghess",
         "unknown"
       ],
-      "createdAt": "2026-12-13"
+      "createdAt": "2026-12-23"
     },
     {
       "id": "raider-gladius",
